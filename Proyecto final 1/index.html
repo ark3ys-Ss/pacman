@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CETEC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Taller de Computación IV</h1>
+        <canvas id="game-canvas" width="600" height="221"></canvas>
+        <div class="game-info">
+            <div>Puntos: <span id="score">1000000000000</span></div>
+            <div>Vidas: <span id="lives">9999999</span></div>
+            <div>Nivel: <span id="level">1</span></div>
+        </div>
+        <div class="controls">
+            <p>Usa las flechas del teclado para mover a Pacman</p>
+        </div>
+        <div class="game-over" id="game-over">
+            <h2>¡Juego Terminado!</h2>
+            <p>Tu puntuación: <span id="final-score">0</span></p>
+            <button id="restart-button">Jugar de nuevo</button>
+        </div>
+        <div><h2>CETEC</h2></div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
